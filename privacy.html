@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clickpool privacy policy</title>
+    <style>
+      :root {
+        color-scheme: dark light;
+      }
+      body {
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 16px;
+        background: #0f172a;
+        color: #f1f5f9;
+      }
+      a {
+        color: #38bdf8;
+      }
+      h1,
+      h2 {
+        line-height: 1.25;
+      }
+      @media (prefers-color-scheme: light) {
+        body {
+          background: #fff;
+          color: #0f172a;
+        }
+        a {
+          color: #0369a1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p><a href="./">← Clickpool</a></p>
+    <h1>Privacy policy</h1>
+    <p>Last updated: 15 November 2026</p>
+    <p>
+      Clickpool lets a host collect photos and videos from an event's guests into the host's own
+      Google Drive. This page says what we keep and what we do not.
+    </p>
+
+    <h2>Who we are</h2>
+    <p>
+      Clickpool is operated by Ritesh Dhekane. Questions and requests:
+      <a href="https://github.com/Ritesh-Dhekane/clickpool/issues">open an issue</a>.
+    </p>
+
+    <h2>What we store</h2>
+    <ul>
+      <li>
+        <strong>Hosts:</strong> the name, email address and Google account ID from your Google
+        sign-in, and a Google refresh token. The token is encrypted and used only to create the
+        event folder in your Drive, let guests upload into it, and show you the photos.
+      </li>
+      <li>
+        <strong>Guests:</strong> the name and phone number or email you type when joining, a
+        generated ID, and an index of what you uploaded (file name, type, size, time, likes). Guests
+        do not sign in with Google.
+      </li>
+      <li><strong>Event data:</strong> the event title, settings, guest list and albums.</li>
+    </ul>
+    <p>
+      <strong>We do not store your photos or videos.</strong> They go straight from the guest's
+      device into the host's Google Drive. When someone views a photo, it passes through our server
+      to the viewer and is not kept. We do not read or analyse the contents of your files.
+    </p>
+
+    <h2>Google user data</h2>
+    <p>
+      Clickpool asks for the <code>drive.file</code> scope, which only gives access to files and
+      folders Clickpool itself creates in the host's Drive. It cannot see the rest of your Drive.
+      Clickpool's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy"
+        >Google API Services User Data Policy</a
+      >, including the Limited Use requirements. We do not sell Google user data, use it for
+      advertising, or let people read it except to run the features above.
+    </p>
+
+    <h2>Face search (optional, off by default)</h2>
+    <p>
+      A host can turn on face search for an event. Then the host's browser finds the faces in the
+      photos and Clickpool stores, for each face, a list of 128 numbers (a fingerprint) and where
+      the face sits in the photo. The photo itself is not uploaded for this, and the fingerprint
+      cannot be turned back into a picture. A guest who taps "Find my photos" takes a selfie that is
+      compared with these fingerprints on their own device; the selfie is not uploaded or stored.
+      The guest's own fingerprint is remembered only in that browser (for "My photos") until they
+      tap "Forget me" or clear site data. Fingerprints are deleted when the photo, the event or the
+      host's account is deleted, or when the host turns face search off. Face fingerprints are used
+      only to group and find photos inside that event. We never use them to identify anyone outside
+      Clickpool, and never share them.
+    </p>
+
+    <h2>Who sees what</h2>
+    <p>
+      The host sees the guest list and every uploaded file, including hidden ones. Approved guests
+      see the gallery unless the host hides items. Anyone with the invite link (and PIN, if set) can
+      ask to join. We share data with no one else; the service runs on Cloudflare and Google
+      infrastructure, which process it on our behalf.
+    </p>
+
+    <h2>Keeping and deleting data</h2>
+    <ul>
+      <li>
+        Hosts can delete an event, or their whole account, in the app. That removes everything we
+        hold about it, including the guest list. Files in your Google Drive stay untouched; delete
+        them in Drive if you want them gone.
+      </li>
+      <li>
+        Hosts can disconnect Google at any time in the app, or revoke access at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+      </li>
+      <li>
+        Guests can ask the host to remove them or their photos. You can also
+        <a href="https://github.com/Ritesh-Dhekane/clickpool/issues">contact us</a> and we will
+        delete a guest's record.
+      </li>
+      <li>Unfinished uploads and rate-limit counters are deleted automatically within a day.</li>
+    </ul>
+
+    <h2>Cookies and storage</h2>
+    <p>
+      We use no cookies and no analytics or advertising trackers. Your browser keeps a sign-in token
+      and a queue of pending uploads locally so the app works after a reload.
+    </p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date above changes with it.</p>
+  </body>
+</html>
