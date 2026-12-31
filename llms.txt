@@ -1,0 +1,24 @@
+# Clickpool
+
+> One shared gallery for all the photos from an event, stored in the host's own Google Drive.
+
+Clickpool is one shared gallery for every photo and video from an event such as a wedding, birthday or college trip. The host signs in with Google, and guests scan a QR code to add their photos. Hosting your own event opens soon. Today you can look around a sample event. Clickpool is a free tool.
+Built by Ritesh Dhekane, a full-stack developer in Pune (https://ritesh-dhekane.github.io/).
+
+## Features
+
+- Files are saved in the host's own Google Drive
+- Guests need no app and no Google account
+- Albums, likes, highlights and ZIP download
+- Optional face search, turned on by the host
+- A PIN, guest approval and co-hosts
+
+## Links
+
+- [Open the site](https://ritesh-dhekane.github.io/clickpool/): how it works and a sample event
+- [Privacy](https://ritesh-dhekane.github.io/clickpool/privacy.html): what is stored
+- [Terms](https://ritesh-dhekane.github.io/clickpool/terms.html): terms of use
+
+## Author
+
+- [Ritesh Dhekane](https://ritesh-dhekane.github.io/): portfolio
